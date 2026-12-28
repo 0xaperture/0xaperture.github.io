@@ -1,0 +1,5 @@
+title: 0xAperture
+description: Curiosity. Engineered.
+url: https://0xaperture.github.io
+baseurl: ""
+exclude: [README.md, DEPLOYMENT.md, Gemfile, Gemfile.lock]
